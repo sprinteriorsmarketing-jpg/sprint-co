@@ -1,1 +1,4 @@
 Keywords/
+
+# Large archives never belong in the site repo (GitHub 100 MB limit)
+*.zip
