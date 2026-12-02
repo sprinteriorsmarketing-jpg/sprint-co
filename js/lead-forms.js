@@ -216,7 +216,20 @@
             });
             var data = await response.json().catch(function () { return {}; });
             if (!response.ok) throw { userMessage: data.message, errors: data.errors };
-            window.location.assign(config.thankYouUrl || '/thank-you.html');
+            var thanks = config.thankYouUrl || '/thank-you.html';
+            var isNewsletter = form.classList.contains('bv2-newsletter-form');
+            var go = function () { if (!go.done) { go.done = true; window.location.assign(thanks); } };
+            if (typeof window.gtag === 'function') {
+                window.gtag('event', isNewsletter ? 'newsletter_signup' : 'generate_lead', {
+                    form_id: form.id || (isNewsletter ? 'newsletter' : 'form'),
+                    lead_service: (body.service || '').slice(0, 100),
+                    page_path: window.location.pathname,
+                    event_callback: go
+                });
+                setTimeout(go, 800);
+            } else {
+                go();
+            }
         } catch (error) {
             showError(form, error.userMessage || error.message || 'We could not submit your request. Please try again.', error.errors || {});
             form.dataset.submitting = 'false'; setLoading(form, false);

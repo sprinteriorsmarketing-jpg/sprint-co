@@ -216,6 +216,9 @@
 
                 // Capture the answers before the form is cleared so the client can keep a copy.
                 var submitted = buildSummary(form);
+                if (typeof window.gtag === 'function') {
+                    window.gtag('event', 'generate_lead', { form_id: form.id || 'design-questionnaire', lead_service: 'Design Questionnaire', page_path: window.location.pathname });
+                }
                 setStatus(statusEl, 'Thank you! Your questionnaire has been submitted. Our team will be in touch within 2 business days. ', 'success');
                 form.reset();
                 if (fileList) fileList.innerHTML = '';
