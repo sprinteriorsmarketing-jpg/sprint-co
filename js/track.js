@@ -1,6 +1,6 @@
 /**
  * Site-wide GA4 engagement tracking (SprintCo).
- * Sends: whatsapp_click, call_click, email_click, checklist_download.
+ * Sends: whatsapp_click, call_click, email_click, checklist_download, cta_click.
  * Lead form events (generate_lead, newsletter_signup) are sent from lead-forms.js
  * and design-questionaire-form-submit.js; calculator_use from the calculator page.
  */
@@ -36,6 +36,12 @@
             if (/wa\.me|whatsapp\.com|api\.whatsapp/i.test(href)) return send('whatsapp_click', params);
             if (/^tel:/i.test(href)) return send('call_click', params);
             if (/^mailto:/i.test(href)) return send('email_click', params);
+        }
+
+        var cta = target.closest('.bv2-inline-cta a, .calc-cta, .svc-callout-btn');
+        if (cta) {
+            var box = cta.closest('[data-cta]');
+            send('cta_click', { cta_type: box ? box.getAttribute('data-cta') : (cta.className || 'cta'), link_url: cta.getAttribute('href') || '', link_text: text(cta) });
         }
 
         var button = target.closest('button');

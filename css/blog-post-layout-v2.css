@@ -746,3 +746,9 @@ button.bv2-btn { font-family: inherit; }
 
 /* Answer-first summary */
 .bv2-post-body .bv2-quick-answer { background: var(--bv2-tint); border-left: 3px solid var(--bv2-accent); padding: 14px 18px; border-radius: 6px; }
+
+/* In-article call to action */
+.bv2-post-body .bv2-inline-cta { margin: 32px 0; padding: 22px 24px; border-radius: 12px; background: #171717; color: #fff; }
+.bv2-post-body .bv2-inline-cta p { color: #e8e8e8; margin: 0 0 14px; }
+.bv2-post-body .bv2-inline-cta .bv2-inline-cta-title { color: #fff; font-weight: 700; font-size: 1.15em; margin-bottom: 6px; }
+.bv2-post-body .bv2-inline-cta a.bv2-btn { color: #fff; text-decoration: none; }
