@@ -37,11 +37,24 @@ RewriteRule ^(?:(?:In|locations)/)?restaurant-interior-designer-(?:secunderabad)
 RewriteRule ^(?:(?:In|locations)/)?restaurant-interior-designer-(?:gandhinagar)(?:\.html)?/?$ /In/restaurant-interior-designer-ahmedabad [NC,R=301,L]
 RewriteRule ^(?:(?:In|locations)/)?restaurant-interior-designer-(?:abu-dhabi)(?:\.html)?/?$ /locations/restaurant-interior-designer-dubai [NC,R=301,L]
 RewriteRule ^(?:(?:In|locations)/)?restaurant-interior-designer-(?:pune)(?:\.html)?/?$ /cities [NC,R=301,L]
-# Thin city pages retired for good (410 Gone).
-RewriteRule ^(?:(?:In|locations)/)?restaurant-interior-designer-(?:abu-road|ajmer|alwar|amreli|amritsar|ankleshwar|aurangabad|bharatpur|bharuch|bhavnagar|bhopal|bhubaneswar|bikaner|bilaspur|bokaro|chikkamagaluru|chittorgarh|coimbatore|darjeeling|dehradun|dharamshala|ernakulam|gangtok|gujarat|guwahati|gwalior|hampi|haridwar|haryana|howrah|hubballi|igatpuri|jabalpur|jaisalmer|jalandhar|jalgaon|jammu|jamnagar|jamshedpur|jhansi)(?:\.html)?/?$ - [NC,G]
-RewriteRule ^(?:(?:In|locations)/)?restaurant-interior-designer-(?:jodhpur|kanpur|kochi|kolhapur|kolkata|kota|kozhikode|ludhiana|madurai|manali|mangalore|mathura|meerut|mussoorie|mysuru|nagaon|nagpur|nainital|nashik|nellore|ooty|panipat|patiala|patna|pimpri-chinchwad|prayagraj|rajkot|rajpur|ranchi|ratnagiri|rohtak|sangamner|satara|shillong|shimla|shirdi|siliguri|solapur|srinagar|thiruvananthapuram)(?:\.html)?/?$ - [NC,G]
-RewriteRule ^(?:(?:In|locations)/)?restaurant-interior-designer-(?:thrissur|tiruchirappalli|tirupati|udaipur|udupi|ujjain|vadodara|valsad|vapi|varanasi|vellore|vijayawada|visakhapatnam)(?:\.html)?/?$ - [NC,G]
-RewriteRule ^(?:(?:In|locations)/)?restaurant-interior-designer-(?:auckland|austin|bahrain|baku|bali|bangkok|beijing|boston|brisbane|brussels|cape-town|cebu|colombo|davao|doha|dublin|galle|greece|guangzhou|hikkaduwa|jakarta|johannesburg|kandy|kuwait-city|london|malta|manila|melbourne|montreal|muscat|nairobi|new-jersey|new-york|paris|perth|phoenix|port-elizabeth|prague|rome|seoul|shanghai|shenzhen|singapore|sydney|tbilisi|tokyo|toronto|turkey|vancouver)(?:\.html)?/?$ - [NC,G]
+# Retired thin city pages -> nearest live city hub (same state), else /cities (Dec 2026).
+# Previously 410; changed so visitors from old links land on a relevant page.
+RewriteRule ^(?:(?:In|locations)/)?restaurant-interior-designer-(?:amreli|ankleshwar|bharuch|bhavnagar|gujarat|jamnagar|rajkot|vadodara)(?:\.html)?/?$ /In/restaurant-interior-designer-ahmedabad [NC,R=301,L]
+RewriteRule ^(?:(?:In|locations)/)?restaurant-interior-designer-(?:valsad|vapi)(?:\.html)?/?$ /In/restaurant-interior-designer-surat [NC,R=301,L]
+RewriteRule ^(?:(?:In|locations)/)?restaurant-interior-designer-(?:aurangabad|igatpuri|jalgaon|kolhapur|nagpur|nashik|pimpri-chinchwad|ratnagiri|sangamner|satara|shirdi|solapur)(?:\.html)?/?$ /In/restaurant-interior-designer-mumbai [NC,R=301,L]
+RewriteRule ^(?:(?:In|locations)/)?restaurant-interior-designer-(?:abu-road|ajmer|alwar|bharatpur|bikaner|chittorgarh|jaisalmer|jodhpur|kota|udaipur)(?:\.html)?/?$ /In/restaurant-interior-designer-jaipur [NC,R=301,L]
+RewriteRule ^(?:(?:In|locations)/)?restaurant-interior-designer-(?:amritsar|jalandhar|ludhiana|patiala|dharamshala|manali|shimla|jammu|srinagar)(?:\.html)?/?$ /In/restaurant-interior-designer-chandigarh [NC,R=301,L]
+RewriteRule ^(?:(?:In|locations)/)?restaurant-interior-designer-(?:panipat|rohtak|haryana|meerut|dehradun|haridwar|mussoorie|nainital)(?:\.html)?/?$ /In/restaurant-interior-designer-delhi [NC,R=301,L]
+RewriteRule ^(?:(?:In|locations)/)?restaurant-interior-designer-(?:kanpur|jhansi|prayagraj|varanasi)(?:\.html)?/?$ /In/restaurant-interior-designer-lucknow [NC,R=301,L]
+RewriteRule ^(?:(?:In|locations)/)?restaurant-interior-designer-(?:mathura)(?:\.html)?/?$ /In/restaurant-interior-designer-agra [NC,R=301,L]
+RewriteRule ^(?:(?:In|locations)/)?restaurant-interior-designer-(?:bhopal|gwalior|jabalpur|ujjain)(?:\.html)?/?$ /In/restaurant-interior-designer-indore [NC,R=301,L]
+RewriteRule ^(?:(?:In|locations)/)?restaurant-interior-designer-(?:bilaspur)(?:\.html)?/?$ /In/restaurant-interior-designer-raipur [NC,R=301,L]
+RewriteRule ^(?:(?:In|locations)/)?restaurant-interior-designer-(?:chikkamagaluru|hampi|hubballi|mangalore|mysuru|udupi)(?:\.html)?/?$ /In/restaurant-interior-designer-bengaluru [NC,R=301,L]
+RewriteRule ^(?:(?:In|locations)/)?restaurant-interior-designer-(?:coimbatore|madurai|ooty|tiruchirappalli|vellore)(?:\.html)?/?$ /In/restaurant-interior-designer-chennai [NC,R=301,L]
+RewriteRule ^(?:(?:In|locations)/)?restaurant-interior-designer-(?:nellore|tirupati|vijayawada|visakhapatnam)(?:\.html)?/?$ /In/restaurant-interior-designer-hyderabad [NC,R=301,L]
+RewriteRule ^(?:(?:In|locations)/)?restaurant-interior-designer-(?:ernakulam|kochi|kozhikode|thiruvananthapuram|thrissur|bhubaneswar|bokaro|darjeeling|gangtok|guwahati|howrah|jamshedpur|kolkata|nagaon|patna|ranchi|shillong|siliguri|rajpur)(?:\.html)?/?$ /cities [NC,R=301,L]
+# Retired international city pages -> the International projects page (Aminia, Dubai).
+RewriteRule ^(?:(?:In|locations)/)?restaurant-interior-designer-(?:auckland|austin|bahrain|baku|bali|bangkok|beijing|boston|brisbane|brussels|cape-town|cebu|colombo|davao|doha|dublin|galle|greece|guangzhou|hikkaduwa|jakarta|johannesburg|kandy|kuwait-city|london|malta|manila|melbourne|montreal|muscat|nairobi|new-jersey|new-york|paris|perth|phoenix|port-elizabeth|prague|rome|seoul|shanghai|shenzhen|singapore|sydney|tbilisi|tokyo|toronto|turkey|vancouver)(?:\.html)?/?$ /locations/restaurant-interior-designer-dubai [NC,R=301,L]
 # Legacy root-level URLs for the live hubs.
 RewriteRule ^(restaurant-interior-designer-(?:dubai))(?:\.html)?$ /locations/$1 [R=301,L]
 RewriteRule ^(restaurant-interior-designer-[a-z-]+?)(?:\.html)?$ /In/$1 [R=301,L]
@@ -255,8 +268,11 @@ RewriteRule (?:\s|%20|%2520)-(?:\s|%20|%2520)Copy(?:\.html)?/?$ - [NC,G]
 # Everything else left over from WordPress is gone for good (410):
 # media/system files, tag/author/feed/pagination archives, unmapped categories.
 RewriteRule ^wp-(?:content|includes)/ - [NC,G]
+RewriteRule ^category/projects/?$ /projects [NC,R=301,L]
 RewriteRule ^(?:tag|author|category)(?:/|$) - [NC,G]
-RewriteRule ^(?:.*/)?feed/?$ - [NC,G]
+# Old WordPress feeds: site feed -> /insights, a post's feed -> that post (old slugs then map on).
+RewriteRule ^(?:comments/)?feed/?$ /insights [NC,R=301,L]
+RewriteRule ^(.+?)/feed/?$ /$1 [NC,R=301,L]
 RewriteRule ^(?:.*/)?page/[0-9]+/?$ - [NC,G]
 RewriteRule ^sign-in/?$ - [NC,G]
 
