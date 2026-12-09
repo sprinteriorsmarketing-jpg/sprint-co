@@ -97,6 +97,9 @@ RewriteRule ^(?:blog/)?(?:luxury-bar-interior-design-trends-in-2025)(?:\.html)?/
 # Merged cluster -> 7-budget-friendly-restaurant-design-ideas
 RewriteRule ^(?:blog/)?(?:7-budget-friendly-restaurant-design-ideas-2025)(?:\.html)?/?$ /7-budget-friendly-restaurant-design-ideas [NC,R=301,L]
 
+# Year-free URL for the kiosk ideas post (Dec 2026)
+RewriteRule ^(?:blog/)?best-kiosk-design-ideas-for-2025(?:\.html)?/?$ /best-kiosk-design-ideas [NC,R=301,L]
+
 # Merged cluster -> In/restaurant-interior-designer-mumbai
 RewriteRule ^(?:blog/)?(?:restaurant-design-and-build-company-mumbai|best-f-b-interior-designer-firm-in-bandra-mumbai|best-restaurant-interior-designer-firm-in-andheri-india)(?:\.html)?/?$ /In/restaurant-interior-designer-mumbai [NC,R=301,L]
 
