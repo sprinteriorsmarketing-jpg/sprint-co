@@ -247,7 +247,7 @@ RewriteRule ^the-branding-secret-every-successful-restaurant(?:\.html)?/?$ /bran
 RewriteRule ^the-branding-secret-every-successful-restaurant-knows-but-wont-tell-you(?:\.html)?/?$ /branding-secret-successful-restaurant-design [NC,R=301,L]
 RewriteRule ^how-to-leverage-google-reviews-to-drive-foot-traffic-to-your-restaurant(?:\.html)?/?$ /google-reviews-help-to-get-more-traffic-to-your-restaurant [NC,R=301,L]
 RewriteRule ^the-truth-about-restaurant-expansionwhy-most-brands-struggle(?:\.html)?/?$ /why-restaurant-expansions-fail-how-to-avoid-it [NC,R=301,L]
-RewriteRule ^the-power-of-visual-merchandising-for-kiosks-design-strategies-to-dominate-high-traffic-areas(?:\.html)?/?$ /best-kiosk-design-ideas-for-2025 [NC,R=301,L]
+RewriteRule ^the-power-of-visual-merchandising-for-kiosks-design-strategies-to-dominate-high-traffic-areas(?:\.html)?/?$ /best-kiosk-design-ideas [NC,R=301,L]
 RewriteRule ^designing-for-gen-z-how-restaurants-can-captivate-the-next-big-spenders(?:\.html)?/?$ /restaurant-interior-design-ideas [NC,R=301,L]
 RewriteRule ^outdoor-dining-inspiration-how-indias-leading-restaurant-designers-create-patios-that-drive-revenue-year-round(?:\.html)?/?$ /best-outdoor-restaurant-patio-designs-in-india [NC,R=301,L]
 RewriteRule ^maximize-orders-with-simple-fixes-your-qsrs-sightlines(?:\.html)?/?$ /qsr-layout-design-tips-for-better-space-speed [NC,R=301,L]
@@ -287,10 +287,6 @@ RewriteRule ^wp-json(?:/|$) - [G]
 # 301 redirect: old slug -> corrected slug (adds "a")
 RewriteCond %{THE_REQUEST} \s/+top-interior-design-ideas-for-luxury-bar/?[\s?] [NC]
 RewriteRule ^ /top-interior-design-ideas-for-a-luxury-bar? [R=301,L]
-
-# 301 redirect: old slug -> corrected slug (adds "-for-2025")
-RewriteCond %{THE_REQUEST} \s/+best-kiosk-design-ideas/?[\s?] [NC]
-RewriteRule ^ /best-kiosk-design-ideas-for-2025? [R=301,L]
 
 # 301 redirect: old slug -> renamed slug
 RewriteCond %{THE_REQUEST} \s/+tuskin-cafe-interior-design/?[\s?] [NC]
