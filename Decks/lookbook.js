@@ -199,9 +199,9 @@ const logoWall = document.getElementById('logoGrid');
 if(logoWall){
   const logos = [];
   for(let i=2;i<=52;i++){
+    if(i===51) continue; // 51 is an animated emoji, not a client logo
     const n = String(i).padStart(2,'0');
-    const ext = (i===51) ? 'gif' : 'png';
-    logos.push('assets/clients/logo-partner-'+n+'.'+ext);
+    logos.push('assets/clients/logo-partner-'+n+'.png');
   }
   logos.unshift('assets/clients/logo-starbucks.png');
   logos.forEach(src=>{
